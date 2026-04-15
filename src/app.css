@@ -1,0 +1,40 @@
+:root {
+  --brand-ochre: #955F20;
+  --brand-ochre-light: #b57a3d;
+  --brand-ochre-soft: #fdf8f3;
+  --brand-dark: #4a2f10;
+  --bubble-shadow: 0 10px 30px rgba(149, 95, 32, 0.15);
+  --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+  background-color: #fffaf5;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  color: var(--brand-dark);
+  padding-bottom: 80px; /* Space for fixed footer */
+  scroll-behavior: smooth;
+}
+
+/* Bubbly Utility */
+.bubbly-card {
+  background: white;
+  border-radius: 30px;
+  border: 2px solid var(--brand-ochre-soft);
+  box-shadow: var(--bubble-shadow);
+  transition: var(--transition-smooth);
+}
+
+.bubbly-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(149, 95, 32, 0.2);
+}
+
+/* Animations */
+@keyframes fadeInSlide {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-in {
+  animation: fadeInSlide 0.6s ease forwards;
+}
